@@ -23,8 +23,7 @@ sits beside the game.
 ## Using it
 
 1. Download `BTF Press Recorder.exe` from [Releases](../../releases) and start it, before or during the game. There is
-   nothing to install. The file is not signed, so Windows may warn you the first time; you can also build it yourself (below),
-   which is the way to get it as long as there is no release yet.
+   nothing to install. The file is not signed, so Windows may warn you the first time; you can also build it yourself (below).
 2. Leave the window open and start a shift as a reporter.
 3. Hold the talk key (K) near your cameraman and say your word. The game asks for your permission first.
 4. After the take, pick a sound in the game's editing room and send it to the station. It then shows up under
