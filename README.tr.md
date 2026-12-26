@@ -23,6 +23,7 @@ program yapar ve oyunun yanında açık durur.
 
 1. [Releases](../../releases) sayfasından `BTF Press Recorder.exe` dosyasını indir ve oyundan önce ya da oyun açıkken
    çalıştır. Kurulum yok. Dosya imzalı olmadığı için Windows ilk seferde uyarabilir; istersen kendin de derleyebilirsin (aşağıda).
+   Releases sayfası boşsa program şimdilik yalnızca böyle elde edilir.
 2. Pencereyi açık bırak ve oyunda muhabir olarak işe başla.
 3. Kameramanının yanında konuşma tuşunu (K) basılı tut ve kelimeni söyle. Oyun önce izin ister.
 4. Çekimden sonra oyundaki kurgu odasında bir ses seç ve haberi merkeze gönder. Haber "Son haberler" altında görünür.
